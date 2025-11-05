@@ -1,0 +1,42 @@
+echo "
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter & logs
+.ipynb_checkpoints/
+*.log
+
+# Data files
+*.csv
+*.tsv
+*.data
+*.dat
+*.npy
+*.npz
+*.pkl
+
+# Model files
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.sav
+
+# Environment/config files
+.env
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+" > .gitignore
